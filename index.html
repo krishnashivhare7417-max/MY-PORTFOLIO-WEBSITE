@@ -242,7 +242,9 @@
   .proj-card p{color:var(--text-dim);font-size:.9rem;flex-grow:1;margin-bottom:1.1rem;}
   .proj-tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.2rem;}
   .proj-tags .tag{font-size:.72rem;padding:.32rem .6rem;}
+  .proj-actions{display:grid;gap:.65rem;border-top:1px solid var(--border-soft);padding-top:1rem;}
   .proj-link{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--font-mono);font-size:.82rem;color:var(--text);border-top:1px solid var(--border-soft);padding-top:1rem;transition:color .2s ease,gap .2s ease;}
+  .proj-actions .proj-link{border-top:0;padding-top:0;}
   .proj-link svg{width:13px;height:13px;}
   .proj-link:hover{color:var(--accent);gap:.6rem;}
   .proj-link.muted{color:var(--text-faint);cursor:default;}
@@ -544,7 +546,10 @@
           <h3>Currency Converter</h3>
           <p>A responsive currency converter with real-time, API-based exchange rates and dynamic currency selection.</p>
           <div class="proj-tags"><span class="tag tag--fe">JavaScript</span><span class="tag tag--fe">REST API</span></div>
-          <a class="proj-link" href="https://github.com/krishnashivhare7417-max/Currency-Converter-webpage" target="_blank" rel="noopener">View Code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+          <div class="proj-actions">
+            <a class="proj-link" href="https://currencyexchangewebsite.netlify.app" target="_blank" rel="noopener">Live Website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+            <a class="proj-link" href="https://github.com/krishnashivhare7417-max/Currency-Converter-webpage" target="_blank" rel="noopener">View Code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+          </div>
         </div>
 
         <div class="proj-card reveal">
